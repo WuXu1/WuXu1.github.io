@@ -2325,12 +2325,20 @@
       "category" : "utilities",
       "beta" : false,
       "screenshotURLs" : [],
-      "version" : "2.1.8",
-      "versionDate" : "2026-11-16",
-      "versionDescription" : "• BuildBox updated to v2.1.8",
-      "size" : 25079319,
-      "downloadURL" : "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.8/BuildBox-2.1.8.ipa",
+      "version" : "2.1.9",
+      "versionDate" : "2026-11-28",
+      "versionDescription" : "• BuildBox updated to v2.1.9",
+      "size" : 27614211,
+      "downloadURL" : "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
       "versions" : [
+        {
+          "version" : "2.1.9",
+          "date" : "2026-11-28",
+          "localizedDescription" : "• BuildBox updated to v2.1.9",
+          "downloadURL" : "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+          "size" : 27614211,
+          "minOSVersion" : "18.0"
+        },
         {
           "version" : "2.1.8",
           "date" : "2026-11-16",
@@ -2487,12 +2495,20 @@
       "category" : "utilities",
       "beta" : false,
       "screenshotURLs" : [],
-      "version" : "1.0.5",
-      "versionDate" : "2026-11-02",
-      "versionDescription" : "Effect presets (Soft/Medium/Strong pills for Depth shadow and 3D border); tighter 3D frame and smaller shadows.",
-      "size" : 889664,
-      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Layers.v1.0.5.ipa",
+      "version" : "1.0.7",
+      "versionDate" : "2026-11-28",
+      "versionDescription" : "• Layers updated to v1.0.7",
+      "size" : 4141702,
+      "downloadURL" : "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
       "versions" : [
+        {
+          "version" : "1.0.7",
+          "date" : "2026-11-28",
+          "localizedDescription" : "• Layers updated to v1.0.7",
+          "downloadURL" : "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
+          "size" : 4141702,
+          "minOSVersion" : "17.0"
+        },
         {
           "version" : "1.0.5",
           "date" : "2026-11-02",

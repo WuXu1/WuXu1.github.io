@@ -817,35 +817,35 @@
       "appstore" : "com.mikevillarroel.buildbox",
       "bundleID" : "com.mikevillarroel.buildbox",
       "category" : "utilities",
-      "changelog" : "• BuildBox updated to v2.1.8",
+      "changelog" : "• BuildBox updated to v2.1.9",
       "contact" : {
         "discord" : "https://bit.ly/wuxuslibrary-discord",
         "web" : "https://bit.ly/wuxus-sources"
       },
       "description" : "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full cycle in one app. It can also import any IPA just to sign it, and inject .deb/.zip tweak packages before signing. Ships as an unsigned IPA. Free with a donate button.",
       "dev" : "MikeBuilds",
-      "down" : "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.8/BuildBox-2.1.8.ipa",
+      "down" : "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
       "icon" : "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
       "name" : "BuildBox",
       "screenshots" : [],
-      "version" : "2.1.8"
+      "version" : "2.1.9"
     },
     {
       "appstore" : "com.mikevillarroel.layers",
       "bundleID" : "com.mikevillarroel.layers",
       "category" : "utilities",
-      "changelog" : "Effect presets (Soft/Medium/Strong pills for Depth shadow and 3D border); tighter 3D frame and smaller shadows.",
+      "changelog" : "• Layers updated to v1.0.7",
       "contact" : {
         "discord" : "https://bit.ly/wuxuslibrary-discord",
         "web" : "https://bit.ly/wuxus-sources"
       },
       "description" : "Bakes icon borders, dock tint and depth shadows into your wallpaper at the exact icon-grid positions - home screen customization, no jailbreak. Ships as an unsigned IPA - sign it with BuildBox, ESign, SideStore or AltStore. Free with a donate button.",
       "dev" : "MikeBuilds",
-      "down" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Layers.v1.0.5.ipa",
+      "down" : "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
       "icon" : "https://mikevillarroel.github.io/mikebuilds-source/icons/layers.png",
       "name" : "Layers",
       "screenshots" : [],
-      "version" : "1.0.5"
+      "version" : "1.0.7"
     }
   ]
 }

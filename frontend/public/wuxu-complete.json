@@ -2325,12 +2325,20 @@
       "category" : "utilities",
       "beta" : false,
       "screenshotURLs" : [],
-      "version" : "2.1.8",
-      "versionDate" : "2026-11-16",
-      "versionDescription" : "• BuildBox updated to v2.1.8",
-      "size" : 25079319,
-      "downloadURL" : "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.8/BuildBox-2.1.8.ipa",
+      "version" : "2.1.9",
+      "versionDate" : "2026-11-28",
+      "versionDescription" : "• BuildBox updated to v2.1.9",
+      "size" : 27614211,
+      "downloadURL" : "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
       "versions" : [
+        {
+          "version" : "2.1.9",
+          "date" : "2026-11-28",
+          "localizedDescription" : "• BuildBox updated to v2.1.9",
+          "downloadURL" : "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+          "size" : 27614211,
+          "minOSVersion" : "18.0"
+        },
         {
           "version" : "2.1.8",
           "date" : "2026-11-16",
@@ -2487,12 +2495,20 @@
       "category" : "utilities",
       "beta" : false,
       "screenshotURLs" : [],
-      "version" : "1.0.5",
-      "versionDate" : "2026-11-02",
-      "versionDescription" : "Effect presets (Soft/Medium/Strong pills for Depth shadow and 3D border); tighter 3D frame and smaller shadows.",
-      "size" : 889664,
-      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Layers.v1.0.5.ipa",
+      "version" : "1.0.7",
+      "versionDate" : "2026-11-28",
+      "versionDescription" : "• Layers updated to v1.0.7",
+      "size" : 4141702,
+      "downloadURL" : "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
       "versions" : [
+        {
+          "version" : "1.0.7",
+          "date" : "2026-11-28",
+          "localizedDescription" : "• Layers updated to v1.0.7",
+          "downloadURL" : "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
+          "size" : 4141702,
+          "minOSVersion" : "17.0"
+        },
         {
           "version" : "1.0.5",
           "date" : "2026-11-02",
@@ -2726,6 +2742,26 @@
   ],
   "news" : [
     {
+      "title" : "Layers Updated!",
+      "identifier" : "update-com.mikevillarroel.layers",
+      "caption" : "Layers updated to v1.0.7",
+      "date" : "2026-11-28",
+      "tintColor" : "7d5cff",
+      "notify" : false,
+      "appID" : "com.mikevillarroel.layers",
+      "imageURL" : "https://mikevillarroel.github.io/mikebuilds-source/icons/layers.png"
+    },
+    {
+      "title" : "BuildBox Updated!",
+      "identifier" : "update-com.mikevillarroel.buildbox",
+      "caption" : "BuildBox updated to v2.1.9",
+      "date" : "2026-11-28",
+      "tintColor" : "2f7cf6",
+      "notify" : false,
+      "appID" : "com.mikevillarroel.buildbox",
+      "imageURL" : "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png"
+    },
+    {
       "title" : "TendieMaker Updated!",
       "identifier" : "update-com.mikevillarroel.tendiemaker",
       "caption" : "TendieMaker updated to v1.1.1",
@@ -2786,16 +2822,6 @@
       "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/72/b7/7f72b76a-5865-3da5-8dc3-71a2b75551e9/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
-      "title" : "BuildBox Updated!",
-      "identifier" : "update-com.mikevillarroel.buildbox",
-      "caption" : "BuildBox updated to v2.1.8",
-      "date" : "2026-11-17",
-      "tintColor" : "2f7cf6",
-      "notify" : false,
-      "appID" : "com.mikevillarroel.buildbox",
-      "imageURL" : "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png"
-    },
-    {
       "title" : "Reddit++ Updated!",
       "identifier" : "update-com.reddit.Reddit",
       "caption" : "Reddit updated to v2026.46.0",
@@ -2834,16 +2860,6 @@
       "notify" : false,
       "appID" : "com.lemon.lvoverseas",
       "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/d8/5b/31d85b5d-7785-5789-df84-1b052afd2e43/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "title" : "Layers Added!",
-      "identifier" : "layers-added",
-      "caption" : "Layers has been added to the source! Click here for more info",
-      "date" : "2026-11-02",
-      "tintColor" : "7d5cff",
-      "notify" : false,
-      "appID" : "com.mikevillarroel.layers",
-      "imageURL" : "https://mikevillarroel.github.io/mikebuilds-source/icons/layers.png"
     },
     {
       "title" : "SceneBox Added!",
