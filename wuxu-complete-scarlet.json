@@ -748,14 +748,14 @@
       "appstore" : "ru.nonamedude.iTorrent",
       "bundleID" : "ru.nonamedude.iTorrent",
       "category" : "utilities",
-      "changelog" : "• iTorrent updated to v2.2.0-1",
+      "changelog" : "• iTorrent updated to v2.3.0-1",
       "contact" : {
         "discord" : "https://bit.ly/wuxuslibrary-discord",
         "web" : "https://bit.ly/wuxus-sources"
       },
       "description" : "iTorrent - a torrent client for iOS with Files app support.\n\nWhat this app can do:\n\n• Download in the background\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app (iOS 11+)\n• File sharing directly from app\n• Download torrent by link\n• Download torrent by magnet\n• Send notification on torrent downloaded\n• WebDAV Server\n• Select files to download or not\n• Change UI to dark theme\n• RSS Feed",
       "dev" : "XITRIX",
-      "down" : "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
+      "down" : "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
       "icon" : "https://user-images.githubusercontent.com/9553519/80646366-3d271680-8a75-11ea-8b60-9c5edd4ffd60.png",
       "name" : "iTorrent",
       "screenshots" : [
@@ -763,7 +763,7 @@
         "https://static.appdb.to/images/cydia-1900000455-iphone-1.png",
         "https://static.appdb.to/images/cydia-1900000455-iphone-2.png"
       ],
-      "version" : "2.2.0-1"
+      "version" : "2.3.0-1"
     },
     {
       "appstore" : "com.leemin.Cowabunga",

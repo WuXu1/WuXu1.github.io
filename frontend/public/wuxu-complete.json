@@ -486,6 +486,13 @@
       "beta" : false,
       "versions" : [
         {
+          "version" : "2.3.0-1",
+          "date" : "2026-12-01",
+          "localizedDescription" : "• iTorrent updated to v2.3.0-1",
+          "downloadURL" : "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "size" : 25073464
+        },
+        {
           "version" : "2.2.0-1",
           "date" : "2026-07-19",
           "localizedDescription" : "• iTorrent updated to v2.2.0-1",
@@ -507,16 +514,16 @@
         "https://static.appdb.to/images/cydia-1900000455-iphone-1.png",
         "https://static.appdb.to/images/cydia-1900000455-iphone-2.png"
       ],
-      "size" : 24288935,
-      "version" : "2.2.0-1",
+      "size" : 25073464,
+      "version" : "2.3.0-1",
       "bundleIdentifier" : "ru.nonamedude.iTorrent",
       "tintColor" : "b31c29",
-      "versionDate" : "2026-07-19",
-      "downloadURL" : "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
+      "versionDate" : "2026-12-01",
+      "downloadURL" : "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
       "subtitle" : "An ordinary torrent client for iOS with Files app support",
       "iconURL" : "https://user-images.githubusercontent.com/9553519/80646366-3d271680-8a75-11ea-8b60-9c5edd4ffd60.png",
       "developerName" : "XITRIX",
-      "versionDescription" : "• iTorrent updated to v2.2.0-1",
+      "versionDescription" : "• iTorrent updated to v2.3.0-1",
       "name" : "iTorrent",
       "localizedDescription" : "iTorrent - a torrent client for iOS with Files app support.\n\nWhat this app can do:\n\n• Download in the background\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app (iOS 11+)\n• File sharing directly from app\n• Download torrent by link\n• Download torrent by magnet\n• Send notification on torrent downloaded\n• WebDAV Server\n• Select files to download or not\n• Change UI to dark theme\n• RSS Feed",
       "appPermissions" : {
@@ -2742,6 +2749,16 @@
   ],
   "news" : [
     {
+      "title" : "iTorrent Updated!",
+      "identifier" : "update-ru.nonamedude.iTorrent",
+      "caption" : "iTorrent updated to v2.3.0-1",
+      "date" : "2026-12-01",
+      "tintColor" : "b31c29",
+      "notify" : false,
+      "appID" : "ru.nonamedude.iTorrent",
+      "imageURL" : "https://user-images.githubusercontent.com/9553519/80646366-3d271680-8a75-11ea-8b60-9c5edd4ffd60.png"
+    },
+    {
       "title" : "Layers Updated!",
       "identifier" : "update-com.mikevillarroel.layers",
       "caption" : "Layers updated to v1.0.7",
@@ -2900,16 +2917,6 @@
       "notify" : false,
       "appID" : "com.leemin.Cowabunga",
       "imageURL" : "https://user-images.githubusercontent.com/52459150/215552092-9dc1e029-da35-43da-867f-17279e3dc180.png"
-    },
-    {
-      "title" : "iTorrent Updated!",
-      "identifier" : "update-ru.nonamedude.iTorrent",
-      "caption" : "iTorrent updated to v2.2.0-1",
-      "date" : "2026-10-20",
-      "tintColor" : "b31c29",
-      "notify" : false,
-      "appID" : "ru.nonamedude.iTorrent",
-      "imageURL" : "https://user-images.githubusercontent.com/9553519/80646366-3d271680-8a75-11ea-8b60-9c5edd4ffd60.png"
     },
     {
       "title" : "Messenger++ Updated!",
