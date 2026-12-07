@@ -882,15 +882,23 @@
     },
     {
       "iconURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/46/c4/bf46c48e-94bb-c30d-601f-d73ed5a70689/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
-      "size" : 322433591,
+      "size" : 316546471,
       "category" : "Social",
       "beta" : false,
-      "versionDescription" : "• X updated to v12.46.1",
+      "versionDescription" : "• X updated to v12.49\n• NFB updated to v7.4.0",
       "developerName" : "Densor",
       "localizedDescription" : "Features:\n\n• Download Videos (even if account private).\n• Replay later feature.\n• Video zoom feature.\n• No history feature.\n• Hide topics tweet feature.\n• Disable video layer caption.\n• Padlock.\n• Font changer.\n• Auto load photos in highest quality feature\n• Undo tweet feature.\n• Reader mode feature.\n• Disable new tweet style (A.K.A edge to edge tweet)\n• Enable voice tweet and voice message in DM.\n• Hide promoted tweet from the timeline.\n• Confirm alert when hit the tweet button.\n• Confirm alert when hit like button.\n• FLEX for debugging.\n\n• And more!",
       "subtitle" : "An new tweak for X!",
       "bundleIdentifier" : "com.atebits.Tweetie2",
       "versions" : [
+        {
+          "version" : "12.49",
+          "date" : "2026-12-02",
+          "localizedDescription" : "• X updated to v12.49\n• NFB updated to v7.4.0",
+          "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.49.+.NFB.v7.4.0.ipa",
+          "size" : 316546471,
+          "sha256" : "e97ac1683abd62defb81752c2202c417a8f40ae4c08935b749e56f7031ea30b7"
+        },
         {
           "version" : "12.46.1",
           "date" : "2026-11-26",
@@ -1056,9 +1064,9 @@
           "size" : 93000000
         }
       ],
-      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.46.1.+.NFB.v7.3.1.ipa",
+      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.49.+.NFB.v7.4.0.ipa",
       "tintColor" : "030303",
-      "version" : "12.46.1",
+      "version" : "12.49",
       "screenshotURLs" : [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/82/3c/21823c75-d122-f771-fba1-2521b3f3237e/1242x2688-1.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/a8/8e/65a88e08-0c52-8675-0b0e-c7ef2dad4325/1242x2688-2.jpg/320x480bb.jpg",
@@ -1108,12 +1116,12 @@
         }
       },
       "name" : "X++",
-      "versionDate" : "2026-11-26"
+      "versionDate" : "2026-12-02"
     },
     {
       "category" : "Social",
-      "version" : "588.1.0",
-      "size" : 256777664,
+      "version" : "589.0.0",
+      "size" : 263793338,
       "tintColor" : "0c63f9",
       "screenshotURLs" : [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/c0/fa/e2c0faf7-2613-0ead-3c3a-193d992e3930/f254967c-6ef9-4cc6-b4bf-e89cf016337c_1-iOS-5.5-Home.png/392x696bb.png",
@@ -1130,8 +1138,8 @@
       "bundleIdentifier" : "com.facebook.Facebook",
       "subtitle" : "Facebook with a number of new features!",
       "beta" : false,
-      "versionDescription" : "• Facebook updated to v588.1.0",
-      "versionDate" : "2026-11-20",
+      "versionDescription" : "• Facebook updated to v589.0.0",
+      "versionDate" : "2026-12-02",
       "appPermissions" : {
         "entitlements" : [
           "application-identifier",
@@ -1185,8 +1193,16 @@
       "developerName" : "Michael Lema",
       "localizedDescription" : "Facebook Wolf brings a number of new features to Facebook such as:\n\nUser\n• Disable marking messages as seen\n• Disable typing status in messages\n• No feed ads\n\nStory\n• Disable marking stories\n• Disable auto-advance in stories\n• Save Story images and videos\n• No story ads (Not working)\n\nFeed\n• Save Feed videos by long-pressing the video\n\nAnd more!",
       "name" : "Facebook++",
-      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v588.1.0.+.iQFace.v1.2.ipa",
+      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v589.0.0.+.iQFace.v1.2.ipa",
       "versions" : [
+        {
+          "version" : "589.0.0",
+          "date" : "2026-12-02",
+          "localizedDescription" : "• Facebook updated to v589.0.0",
+          "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v589.0.0.+.iQFace.v1.2.ipa",
+          "size" : 263793338,
+          "sha256" : "7f9168aab7fff41addc1c5fd827e77622209a17b7d4ef9c6b6a263c612b7285b"
+        },
         {
           "version" : "588.1.0",
           "date" : "2026-11-20",
@@ -1717,6 +1733,14 @@
       "iconURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/f9/36/22f936bd-f61d-d1e1-8227-7352688e9367/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "versions" : [
         {
+          "version" : "9.2.1",
+          "date" : "2026-12-06",
+          "localizedDescription" : "• SoundCloud updated to v9.2.1",
+          "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.2.1.+.NexaSC-b5.ipa",
+          "size" : 166904495,
+          "sha256" : "ba556e98cdd5af5d50fad9958b8cc17190fbd53d3451ae0231e1e4aabf634ffd"
+        },
+        {
           "version" : "9.1.0",
           "date" : "2026-11-25",
           "localizedDescription" : "• SoundCloud updated to v9.1.0",
@@ -1804,11 +1828,11 @@
         }
       ],
       "localizedDescription" : "Steps to unlock SoundCloud Go+ and Downloading Songs:\n\n1.) Open SoundCloud\n2.) Press and hold the Home button on the bottom-left corner of the tab bar\n3.) Tap Settings ⚙️ on the bottom\n4.) Toggle on: Unlock Plus Subscription, Download Songs\n5.) Tap the checkmark ✔️ icon on the top-right corner and click Restart Now\n\nSteps to Download Songs:\n\n1.) Play any song\n2.) Tap the orange 🟠 Download icon ⬇️ to download the song\n3.) Swipe down to exit the song\n4.) Press and hold the Home button on the bottom-left corner of the tab bar\n5.) Tap the downloaded song to play it\n6.) Swipe down to exit the song\n7.) Swipe from right-to-left on the downloaded song you want to export\n8.) Tap Save to Files, choose where you want to save the song, then tap Save",
-      "size" : 166748130,
-      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.1.0.+.NexaSC-b5.ipa",
-      "versionDate" : "2026-11-25",
+      "size" : 166904495,
+      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/SoundCloud.v9.2.1.+.NexaSC-b5.ipa",
+      "versionDate" : "2026-12-06",
       "beta" : false,
-      "versionDescription" : "• SoundCloud updated to v9.1.0",
+      "versionDescription" : "• SoundCloud updated to v9.2.1",
       "appPermissions" : {
         "entitlements" : [
           "application-identifier",
@@ -1848,7 +1872,7 @@
       "subtitle" : "SoundCloud with no ads! Read Description.",
       "tintColor" : "0a0a0a",
       "bundleIdentifier" : "com.soundcloud.TouchApp",
-      "version" : "9.1.0"
+      "version" : "9.2.1"
     },
     {
       "iconURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/b4/f5/01b4f500-a216-ede2-81dd-e6b4668e53cf/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
@@ -2607,12 +2631,20 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/90/f0/3e90f04b-3370-8693-9da7-389727269bd1/39c1679e-1446-4ba0-b49d-95337ee04d49_Reddit_SS_5.5_4.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/ef/32/cdef3232-e4b6-64ef-0c86-68edc197000b/d4453d1f-b547-44e2-b761-1316d216b3b0_Reddit_SS_5.5_5.jpg/392x696bb.jpg"
       ],
-      "version" : "2026.46.0",
-      "versionDate" : "2026-11-16",
-      "versionDescription" : "• Reddit updated to v2026.46.0",
-      "size" : 145441527,
-      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.46.0.+.RedditFilter.ipa",
+      "version" : "2026.48.1",
+      "versionDate" : "2026-12-02",
+      "versionDescription" : "• Reddit updated to v2026.48.1",
+      "size" : 148794622,
+      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.48.1.+.RedditFilter.ipa",
       "versions" : [
+        {
+          "version" : "2026.48.1",
+          "date" : "2026-12-02",
+          "localizedDescription" : "• Reddit updated to v2026.48.1",
+          "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.48.1.+.RedditFilter.ipa",
+          "size" : 148794622,
+          "sha256" : "197ebe1d63364c01bbc5bbb548d49fb6f6d346755f12677af88580a05da799c6"
+        },
         {
           "version" : "2026.46.0",
           "date" : "2026-11-16",
@@ -2749,6 +2781,46 @@
   ],
   "news" : [
     {
+      "title" : "Reddit++ Updated!",
+      "identifier" : "update-com.reddit.Reddit",
+      "caption" : "Reddit updated to v2026.48.1",
+      "date" : "2026-12-07",
+      "tintColor" : "a24320",
+      "notify" : false,
+      "appID" : "com.reddit.Reddit",
+      "imageURL" : "https://www.investopedia.com/thmb/q2-oTV_wD-ynvqaI2OYvE-y4QB4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1048288996-865a5458473b4ede9773207d39ad29d0.jpg"
+    },
+    {
+      "title" : "SoundCloud++ Updated!",
+      "identifier" : "update-com.soundcloud.TouchApp",
+      "caption" : "SoundCloud updated to v9.2.1",
+      "date" : "2026-12-07",
+      "tintColor" : "0a0a0a",
+      "notify" : true,
+      "appID" : "com.soundcloud.TouchApp",
+      "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/f9/36/22f936bd-f61d-d1e1-8227-7352688e9367/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "title" : "Facebook++ Updated!",
+      "identifier" : "update-com.facebook.Facebook",
+      "caption" : "Facebook updated to v589.0.0",
+      "date" : "2026-12-07",
+      "tintColor" : "0c63f9",
+      "notify" : true,
+      "appID" : "com.facebook.Facebook",
+      "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/72/b7/7f72b76a-5865-3da5-8dc3-71a2b75551e9/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "title" : "X++ Updated!",
+      "identifier" : "update-com.atebits.Tweetie2",
+      "caption" : "X updated to v12.49",
+      "date" : "2026-12-07",
+      "tintColor" : "030303",
+      "notify" : true,
+      "appID" : "com.atebits.Tweetie2",
+      "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/46/c4/bf46c48e-94bb-c30d-601f-d73ed5a70689/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "title" : "iTorrent Updated!",
       "identifier" : "update-ru.nonamedude.iTorrent",
       "caption" : "iTorrent updated to v2.3.0-1",
@@ -2789,26 +2861,6 @@
       "imageURL" : "https://mikevillarroel.github.io/mikebuilds-source/icons/tendiemaker.png"
     },
     {
-      "title" : "X++ Updated!",
-      "identifier" : "update-com.atebits.Tweetie2",
-      "caption" : "X updated to v12.46.1",
-      "date" : "2026-11-27",
-      "tintColor" : "030303",
-      "notify" : true,
-      "appID" : "com.atebits.Tweetie2",
-      "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/46/c4/bf46c48e-94bb-c30d-601f-d73ed5a70689/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "title" : "SoundCloud++ Updated!",
-      "identifier" : "update-com.soundcloud.TouchApp",
-      "caption" : "SoundCloud updated to v9.1.0",
-      "date" : "2026-11-26",
-      "tintColor" : "0a0a0a",
-      "notify" : true,
-      "appID" : "com.soundcloud.TouchApp",
-      "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/f9/36/22f936bd-f61d-d1e1-8227-7352688e9367/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-    },
-    {
       "title" : "Twitch++ Updated!",
       "identifier" : "update-tv.twitch",
       "caption" : "Twitch updated to v32.2",
@@ -2827,26 +2879,6 @@
       "notify" : false,
       "appID" : "com.google.ios.youtube",
       "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/43/35/8e43350e-2dad-ac27-13d4-71eac741cf80/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "title" : "Facebook++ Updated!",
-      "identifier" : "update-com.facebook.Facebook",
-      "caption" : "Facebook updated to v588.1.0",
-      "date" : "2026-11-21",
-      "tintColor" : "0c63f9",
-      "notify" : true,
-      "appID" : "com.facebook.Facebook",
-      "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/72/b7/7f72b76a-5865-3da5-8dc3-71a2b75551e9/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
-    },
-    {
-      "title" : "Reddit++ Updated!",
-      "identifier" : "update-com.reddit.Reddit",
-      "caption" : "Reddit updated to v2026.46.0",
-      "date" : "2026-11-17",
-      "tintColor" : "a24320",
-      "notify" : false,
-      "appID" : "com.reddit.Reddit",
-      "imageURL" : "https://www.investopedia.com/thmb/q2-oTV_wD-ynvqaI2OYvE-y4QB4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1048288996-865a5458473b4ede9773207d39ad29d0.jpg"
     },
     {
       "title" : "TikTok++ Updated!",
