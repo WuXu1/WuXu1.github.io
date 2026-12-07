@@ -1995,6 +1995,14 @@
       "iconURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/43/35/8e43350e-2dad-ac27-13d4-71eac741cf80/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
       "versions" : [
         {
+          "version" : "21.49.5",
+          "date" : "2026-12-07",
+          "localizedDescription" : "• YouTube updated to v21.49.5\n• YTPlus updated to v6.0.1",
+          "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.49.5.+.YTPlus.v6.0.1.ipa",
+          "size" : 174074311,
+          "sha256" : "ef9b8b0f2aa2ed3683e41ee57bcaf55d06acd0d1c9f8eaab6b19ae944b945ccb"
+        },
+        {
           "version" : "21.47.6",
           "date" : "2026-11-22",
           "localizedDescription" : "• YouTube updated to v21.47.6",
@@ -2088,11 +2096,11 @@
         }
       ],
       "localizedDescription" : "DO NOT ENABLE RETURN YOUTUBE DISLIKE, IT CAN CRASH THE APP.\n\nTweak preferences can be found in the YouTube Settings\n\nFeatures:\n\n• Download videos, audio (including audio track selection), thumbnails, posts, and profile pictures\n• Copy video, comment, and post information\n• Interface customization: Remove feed elements, reorder tabs, enable OLED mode, and as use Shorts-only mode\n• Player settings: Gestures, default quality, preferred audio track\n• Save, Load and Restore settings. Clear cache once or automatically on app startup\n• Built-in SponsorBlock\n• And much, much more",
-      "size" : 172278702,
-      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.47.6.+.YTPlus.6.0.base.ipa",
-      "versionDate" : "2026-11-22",
+      "size" : 174074311,
+      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.49.5.+.YTPlus.v6.0.1.ipa",
+      "versionDate" : "2026-12-07",
       "beta" : false,
-      "versionDescription" : "• YouTube updated to v21.47.6",
+      "versionDescription" : "• YouTube updated to v21.49.5\n• YTPlus updated to v6.0.1",
       "appPermissions" : {
         "entitlements" : [
           "application-identifier",
@@ -2136,7 +2144,7 @@
       "subtitle" : "The All-In-One Tweak for YouTube.",
       "tintColor" : "f90505",
       "bundleIdentifier" : "com.google.ios.youtube",
-      "version" : "21.47.6"
+      "version" : "21.49.5"
     },
     {
       "iconURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/b2/08/d6b20859-b86e-5b7c-4ebc-8258c0f9b754/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
@@ -2729,12 +2737,20 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/a6/e6/dfa6e626-5e8e-b267-a9fa-e299fb81ca96/f1b8408a-d231-4e9a-aeff-9bcc55be2d34_04-1242x2208.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/6d/2a/326d2a95-329a-bb30-c491-a8e219ecaa70/d09d7800-f33b-4f91-b9a7-1c0a8a9fc7bb_05-1242x2208.png/392x696bb.png"
       ],
-      "version" : "32.2",
-      "versionDate" : "2026-11-23",
-      "versionDescription" : "• Twitch updated to v32.2\n• TwitchAdBlock updated to v0.1.24",
-      "size" : 196595031,
-      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.2.+.TwitchAdBlock.v0.1.24.ipa",
+      "version" : "32.3",
+      "versionDate" : "2026-12-06",
+      "versionDescription" : "• Twitch updated to v32.3\n• TwitchAdBlock updated to v0.1.31",
+      "size" : 197618451,
+      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.3.+.TwitchAdBlock.v0.1.31.ipa",
       "versions" : [
+        {
+          "version" : "32.3",
+          "date" : "2026-12-06",
+          "localizedDescription" : "• Twitch updated to v32.3\n• TwitchAdBlock updated to v0.1.31",
+          "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.3.+.TwitchAdBlock.v0.1.31.ipa",
+          "size" : 197618451,
+          "sha256" : "787fec08f63ca787f9b7671fca4657392925b59f3054f7be47635e337f734cba"
+        },
         {
           "version" : "32.2",
           "date" : "2026-11-23",
