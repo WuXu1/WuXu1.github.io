@@ -1120,8 +1120,8 @@
     },
     {
       "category" : "Social",
-      "version" : "589.0.0",
-      "size" : 263793338,
+      "version" : "590.0.0",
+      "size" : 268336634,
       "tintColor" : "0c63f9",
       "screenshotURLs" : [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/c0/fa/e2c0faf7-2613-0ead-3c3a-193d992e3930/f254967c-6ef9-4cc6-b4bf-e89cf016337c_1-iOS-5.5-Home.png/392x696bb.png",
@@ -1138,8 +1138,8 @@
       "bundleIdentifier" : "com.facebook.Facebook",
       "subtitle" : "Facebook with a number of new features!",
       "beta" : false,
-      "versionDescription" : "• Facebook updated to v589.0.0",
-      "versionDate" : "2026-12-02",
+      "versionDescription" : "• Facebook updated to v590.0.0",
+      "versionDate" : "2026-12-08",
       "appPermissions" : {
         "entitlements" : [
           "application-identifier",
@@ -1193,8 +1193,16 @@
       "developerName" : "Michael Lema",
       "localizedDescription" : "Facebook Wolf brings a number of new features to Facebook such as:\n\nUser\n• Disable marking messages as seen\n• Disable typing status in messages\n• No feed ads\n\nStory\n• Disable marking stories\n• Disable auto-advance in stories\n• Save Story images and videos\n• No story ads (Not working)\n\nFeed\n• Save Feed videos by long-pressing the video\n\nAnd more!",
       "name" : "Facebook++",
-      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v589.0.0.+.iQFace.v1.2.ipa",
+      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v590.0.0.+.iQFace.v1.2.ipa",
       "versions" : [
+        {
+          "version" : "590.0.0",
+          "date" : "2026-12-08",
+          "localizedDescription" : "• Facebook updated to v590.0.0",
+          "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v590.0.0.+.iQFace.v1.2.ipa",
+          "size" : 268336634,
+          "sha256" : "c686e9e374e02b37c6f046e20b3030f48bf11136d688c451fed928187c27589c"
+        },
         {
           "version" : "589.0.0",
           "date" : "2026-12-02",
@@ -2639,12 +2647,20 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/90/f0/3e90f04b-3370-8693-9da7-389727269bd1/39c1679e-1446-4ba0-b49d-95337ee04d49_Reddit_SS_5.5_4.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/ef/32/cdef3232-e4b6-64ef-0c86-68edc197000b/d4453d1f-b547-44e2-b761-1316d216b3b0_Reddit_SS_5.5_5.jpg/392x696bb.jpg"
       ],
-      "version" : "2026.48.1",
-      "versionDate" : "2026-12-02",
-      "versionDescription" : "• Reddit updated to v2026.48.1",
-      "size" : 148794622,
-      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.48.1.+.RedditFilter.ipa",
+      "version" : "2026.49.0",
+      "versionDate" : "2026-12-08",
+      "versionDescription" : "• Reddit updated to v2026.49.0",
+      "size" : 149192595,
+      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.49.0.+.RedditFilter.ipa",
       "versions" : [
+        {
+          "version" : "2026.49.0",
+          "date" : "2026-12-08",
+          "localizedDescription" : "• Reddit updated to v2026.49.0",
+          "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.49.0.+.RedditFilter.ipa",
+          "size" : 149192595,
+          "sha256" : "ea97c4e891471fe5513c0f0605444132b98c6e1944e11806057e81668159058c"
+        },
         {
           "version" : "2026.48.1",
           "date" : "2026-12-02",
@@ -2805,6 +2821,26 @@
   ],
   "news" : [
     {
+      "title" : "Reddit++ Updated!",
+      "identifier" : "update-com.reddit.Reddit",
+      "caption" : "Reddit updated to v2026.49.0",
+      "date" : "2026-12-09",
+      "tintColor" : "a24320",
+      "notify" : false,
+      "appID" : "com.reddit.Reddit",
+      "imageURL" : "https://www.investopedia.com/thmb/q2-oTV_wD-ynvqaI2OYvE-y4QB4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1048288996-865a5458473b4ede9773207d39ad29d0.jpg"
+    },
+    {
+      "title" : "Facebook++ Updated!",
+      "identifier" : "update-com.facebook.Facebook",
+      "caption" : "Facebook updated to v590.0.0",
+      "date" : "2026-12-09",
+      "tintColor" : "0c63f9",
+      "notify" : true,
+      "appID" : "com.facebook.Facebook",
+      "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/72/b7/7f72b76a-5865-3da5-8dc3-71a2b75551e9/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
       "title" : "Twitch++ Updated!",
       "identifier" : "update-tv.twitch",
       "caption" : "Twitch updated to v32.4",
@@ -2825,16 +2861,6 @@
       "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/43/35/8e43350e-2dad-ac27-13d4-71eac741cf80/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "title" : "Reddit++ Updated!",
-      "identifier" : "update-com.reddit.Reddit",
-      "caption" : "Reddit updated to v2026.48.1",
-      "date" : "2026-12-07",
-      "tintColor" : "a24320",
-      "notify" : false,
-      "appID" : "com.reddit.Reddit",
-      "imageURL" : "https://www.investopedia.com/thmb/q2-oTV_wD-ynvqaI2OYvE-y4QB4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1048288996-865a5458473b4ede9773207d39ad29d0.jpg"
-    },
-    {
       "title" : "SoundCloud++ Updated!",
       "identifier" : "update-com.soundcloud.TouchApp",
       "caption" : "SoundCloud updated to v9.2.1",
@@ -2843,16 +2869,6 @@
       "notify" : true,
       "appID" : "com.soundcloud.TouchApp",
       "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/f9/36/22f936bd-f61d-d1e1-8227-7352688e9367/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "title" : "Facebook++ Updated!",
-      "identifier" : "update-com.facebook.Facebook",
-      "caption" : "Facebook updated to v589.0.0",
-      "date" : "2026-12-07",
-      "tintColor" : "0c63f9",
-      "notify" : true,
-      "appID" : "com.facebook.Facebook",
-      "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/72/b7/7f72b76a-5865-3da5-8dc3-71a2b75551e9/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "title" : "X++ Updated!",

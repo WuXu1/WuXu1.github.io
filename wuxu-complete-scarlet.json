@@ -379,14 +379,14 @@
       "appstore" : "com.reddit.Reddit",
       "bundleID" : "com.reddit.Reddit",
       "category" : "Lifestyle",
-      "changelog" : "• Reddit updated to v2026.48.1",
+      "changelog" : "• Reddit updated to v2026.49.0",
       "contact" : {
         "discord" : "https://bit.ly/wuxuslibrary-discord",
         "web" : "https://bit.ly/wuxus-sources"
       },
       "description" : "Features:\n\n• (Coming soon)",
       "dev" : "Moe",
-      "down" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.48.1.+.RedditFilter.ipa",
+      "down" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.49.0.+.RedditFilter.ipa",
       "icon" : "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/74/9d/a1749d85-1061-a0ac-0731-6ea329d668cf/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "name" : "Reddit++",
       "screenshots" : [
@@ -396,7 +396,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/90/f0/3e90f04b-3370-8693-9da7-389727269bd1/39c1679e-1446-4ba0-b49d-95337ee04d49_Reddit_SS_5.5_4.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/ef/32/cdef3232-e4b6-64ef-0c86-68edc197000b/d4453d1f-b547-44e2-b761-1316d216b3b0_Reddit_SS_5.5_5.jpg/392x696bb.jpg"
       ],
-      "version" : "2026.48.1"
+      "version" : "2026.49.0"
     }
   ],
   "Social" : [
@@ -430,14 +430,14 @@
       "appstore" : "com.facebook.Facebook",
       "bundleID" : "com.facebook.Facebook",
       "category" : "Social",
-      "changelog" : "• Facebook updated to v589.0.0",
+      "changelog" : "• Facebook updated to v590.0.0",
       "contact" : {
         "discord" : "https://bit.ly/wuxuslibrary-discord",
         "web" : "https://bit.ly/wuxus-sources"
       },
       "description" : "Facebook Wolf brings a number of new features to Facebook such as:\n\nUser\n• Disable marking messages as seen\n• Disable typing status in messages\n• No feed ads\n\nStory\n• Disable marking stories\n• Disable auto-advance in stories\n• Save Story images and videos\n• No story ads (Not working)\n\nFeed\n• Save Feed videos by long-pressing the video\n\nAnd more!",
       "dev" : "Michael Lema",
-      "down" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v589.0.0.+.iQFace.v1.2.ipa",
+      "down" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v590.0.0.+.iQFace.v1.2.ipa",
       "icon" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/72/b7/7f72b76a-5865-3da5-8dc3-71a2b75551e9/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
       "name" : "Facebook++",
       "screenshots" : [
@@ -452,7 +452,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/29/3e/02293e8a-d565-25b2-2405-31389c8a6e6e/ee650e7b-1eaa-4de6-81a2-0b35dac16446_9-iOS-5.5-Write_with_AI.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/b2/32/f6b2327b-e56b-7c4c-b41b-2ee19340e8d5/89fe27f2-ff0a-4a61-a502-73c2bd05da89_10-iOS-5.5-Notifications.png/392x696bb.png"
       ],
-      "version" : "589.0.0"
+      "version" : "590.0.0"
     },
     {
       "appstore" : "com.zhiliaoapp.musically",
