@@ -175,6 +175,29 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/6d/2a/326d2a95-329a-bb30-c491-a8e219ecaa70/d09d7800-f33b-4f91-b9a7-1c0a8a9fc7bb_05-1242x2208.png/392x696bb.png"
       ],
       "version" : "32.4"
+    },
+    {
+      "appstore" : "com.google.ios.youtubemusic",
+      "bundleID" : "com.google.ios.youtubemusic",
+      "category" : "Entertainment",
+      "changelog" : "Uploaded YTMusic + YTMace v9.49.2",
+      "contact" : {
+        "discord" : "https://bit.ly/wuxuslibrary-discord",
+        "web" : "https://bit.ly/wuxus-sources"
+      },
+      "description" : "Tweaked YouTube Music - YTMace\n\nFeatures:\n\n• Coming Soon\n\nInstructions to Download Music:\n\n1.) Play any song\n2.) Scroll from right-to-left on the toolbar until you see ⬇️Download and tap it\n3.) Tap on Download audio\n4.) Swipe down to exit song\n5.) Tap on the ⬇️ Downloads icon on the bottom tab bar\n6.) Press and hold on the song you want to save\n7.) Tap share ⬆️ to save the song",
+      "dev" : "",
+      "down" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.49.2.ipa",
+      "icon" : "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/64/d3/c764d335-d622-11f4-da72-2838f643f1c9/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+      "name" : "YouTube Music++",
+      "screenshots" : [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/ca/c6/53cac63c-57db-db93-5bf9-bdcd33d67eae/APP_IPHONE_55-0.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/3a/63/4e3a6395-c8c3-f869-e18d-3cac82874b7d/APP_IPHONE_55-1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/f6/f0/d9f6f0a2-e6a2-5872-d678-c4f95e8c1f10/APP_IPHONE_55-2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/33/a4/5033a49e-d55a-7fa1-ccf5-615089573cb9/APP_IPHONE_55-3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/49/1c/0d491cd3-b74d-242a-2604-358fcb1f1df1/APP_IPHONE_55-4.png/392x696bb.png"
+      ],
+      "version" : "9.49.2"
     }
   ],
   "Games" : [

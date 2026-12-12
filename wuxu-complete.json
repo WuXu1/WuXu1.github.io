@@ -2840,9 +2840,78 @@
           "NSUserTrackingUsageDescription" : "Your iOS advertising ID and device data will be used to support creators and provide a personal ad experience."
         }
       }
+    },
+    {
+      "name" : "YouTube Music++",
+      "bundleIdentifier" : "com.google.ios.youtubemusic",
+      "developerName" : "",
+      "subtitle" : "An open-source YouTube Music enhancement for iOS, from the maker of YTKACE.",
+      "localizedDescription" : "Tweaked YouTube Music - YTMace\n\nFeatures:\n\n• Coming Soon\n\nInstructions to Download Music:\n\n1.) Play any song\n2.) Scroll from right-to-left on the toolbar until you see ⬇️Download and tap it\n3.) Tap on Download audio\n4.) Swipe down to exit song\n5.) Tap on the ⬇️ Downloads icon on the bottom tab bar\n6.) Press and hold on the song you want to save\n7.) Tap share ⬆️ to save the song",
+      "iconURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/64/d3/c764d335-d622-11f4-da72-2838f643f1c9/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+      "tintColor" : "a2253d",
+      "category" : "Entertainment",
+      "beta" : false,
+      "screenshotURLs" : [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/ca/c6/53cac63c-57db-db93-5bf9-bdcd33d67eae/APP_IPHONE_55-0.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/3a/63/4e3a6395-c8c3-f869-e18d-3cac82874b7d/APP_IPHONE_55-1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/f6/f0/d9f6f0a2-e6a2-5872-d678-c4f95e8c1f10/APP_IPHONE_55-2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/33/a4/5033a49e-d55a-7fa1-ccf5-615089573cb9/APP_IPHONE_55-3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/49/1c/0d491cd3-b74d-242a-2604-358fcb1f1df1/APP_IPHONE_55-4.png/392x696bb.png"
+      ],
+      "version" : "9.49.2",
+      "versionDate" : "2026-12-12",
+      "versionDescription" : "Uploaded YTMusic + YTMace v9.49.2",
+      "size" : 119623071,
+      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.49.2.ipa",
+      "versions" : [
+        {
+          "version" : "9.49.2",
+          "date" : "2026-12-12",
+          "localizedDescription" : "Uploaded YTMusic + YTMace v9.49.2",
+          "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.49.2.ipa",
+          "size" : 119623071,
+          "sha256" : "ac0acaeeb2ab81d030a6bb063e5ef553e7b6268a13ac3267198038aa61831002",
+          "minOSVersion" : "17.0"
+        }
+      ],
+      "appPermissions" : {
+        "entitlements" : [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.carplay-audio",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.mediasetup",
+          "com.apple.developer.networking.multicast",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.siri",
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy" : {
+          "NSBluetoothAlwaysUsageDescription" : "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
+          "NSCameraUsageDescription" : "To take a profile picture, allow YouTube Music to access your camera.",
+          "NSBluetoothPeripheralUsageDescription" : "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
+          "NSPhotoLibraryAddUsageDescription" : "To save images, allow YouTube Music to access your photo library.",
+          "NSLocalNetworkUsageDescription" : "Access to your network allows YouTube Music to discover and connect to devices such as your TV.",
+          "NSMicrophoneUsageDescription" : "This lets you include audio with your videos.",
+          "NSContactsUsageDescription" : "This will allow you to invite your family into your membership plan.",
+          "NSPhotoLibraryUsageDescription" : "To choose a profile picture, allow YouTube Music to access your photos."
+        }
+      }
     }
   ],
   "news" : [
+    {
+      "title" : "YouTube Music++ Added!",
+      "identifier" : "youtube-music-added",
+      "caption" : "YouTube Music++ has been added to the source! Click here for more info",
+      "date" : "2026-12-12",
+      "tintColor" : "a2253d",
+      "notify" : false,
+      "appID" : "com.google.ios.youtubemusic",
+      "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/64/d3/c764d335-d622-11f4-da72-2838f643f1c9/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
+    },
     {
       "title" : "Facebook++ Updated!",
       "identifier" : "update-com.facebook.Facebook",
