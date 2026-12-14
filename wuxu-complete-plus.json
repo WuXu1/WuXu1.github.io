@@ -2858,12 +2858,20 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/33/a4/5033a49e-d55a-7fa1-ccf5-615089573cb9/APP_IPHONE_55-3.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/49/1c/0d491cd3-b74d-242a-2604-358fcb1f1df1/APP_IPHONE_55-4.png/392x696bb.png"
       ],
-      "version" : "9.49.2",
-      "versionDate" : "2026-12-12",
-      "versionDescription" : "Uploaded YTMusic + YTMace v9.49.2",
-      "size" : 119623071,
-      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.49.2.ipa",
+      "version" : "9.50.2",
+      "versionDate" : "2026-12-13",
+      "versionDescription" : "• YouTube Music updated to v9.50.2\n• YTMACE updated to v0.1.4",
+      "size" : 120265413,
+      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.50.2.+.YTMACE.v0.1.4.ipa",
       "versions" : [
+        {
+          "version" : "9.50.2",
+          "date" : "2026-12-13",
+          "localizedDescription" : "• YouTube Music updated to v9.50.2\n• YTMACE updated to v0.1.4",
+          "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.50.2.+.YTMACE.v0.1.4.ipa",
+          "size" : 120265413,
+          "sha256" : "9c339d3abd147c5e9ba583b2b7c40e65bc088e1ba80fff9724ba471959ec9d93"
+        },
         {
           "version" : "9.49.2",
           "date" : "2026-12-12",
