@@ -201,6 +201,13 @@
       "beta" : false,
       "versions" : [
         {
+          "version" : "2.0.1",
+          "date" : "2026-12-16",
+          "localizedDescription" : "• PPSSPP updated to v2.0.1",
+          "downloadURL" : "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+          "size" : 20507061
+        },
+        {
           "version" : "2.0",
           "date" : "2026-12-09",
           "localizedDescription" : "• PPSSPP updated to v2.0",
@@ -229,16 +236,16 @@
         "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/sGWgR6z.png",
         "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/AFKTdmZ.png"
       ],
-      "size" : 20422762,
-      "version" : "2.0",
+      "size" : 20507061,
+      "version" : "2.0.1",
       "bundleIdentifier" : "org.ppsspp.ppsspp",
       "tintColor" : "21486b",
-      "versionDate" : "2026-12-09",
-      "downloadURL" : "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+      "versionDate" : "2026-12-16",
+      "downloadURL" : "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
       "subtitle" : "A fast and portable PSP emulator for IOS",
       "iconURL" : "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/JP0Fncv.png",
       "developerName" : "Henrik Rydgård",
-      "versionDescription" : "• PPSSPP updated to v2.0",
+      "versionDescription" : "• PPSSPP updated to v2.0.1",
       "name" : "PPSSPP",
       "localizedDescription" : "PPSSPP is the best and only PSP emulator for iOS written in C++. It is capable of running a lot of original games but, depending on the power of your device, not all may run at full speed due to restrictions on non-jailbroken devices.\n\nThe app was originally created by Henrik Rydgård in November 2012; however, iOS builds are mostly managed by talented developer, Karen Tsai (aka @angelxwind) and a large group of contributors that submit issue reports and fixes. Several versions of PPSSPP can be played on numerous devices such as Android, Windows, Mac, Linux and Blackberry 10. The iOS version can be found on both Jailbreak and non-Jailbreak devices.\n\nPPSSPP supports all versions of iPad, iPhone, iPod touch running iOS 5 and above; this includes iPhone 5 and other retina-enabled devices. The emulator does not require bios to play, PPSSPP is - in many ways - a “HLE” emulator. PPSSPP requires ROM images, specifically .ISO or .CSO files, to play. No ROMs are included in this copy of the emulator. If you own any games, add them through iTunes Sharing or other programs like 'iExplorer.' Keep in mind these files are extremely big, sometimes taking several gigs in size.\n\nThe emulator is built to use JIT decompilers (dynarecs) which can only be accessed on a jailbroken device due to the codesigining requirement. Therefore, most games will run very slow on non-jailbroken devices; however, there are a few older PSP games that will run just fine and up to speed depending on your iOS device.",
       "appPermissions" : {
@@ -2808,12 +2815,20 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/a6/e6/dfa6e626-5e8e-b267-a9fa-e299fb81ca96/f1b8408a-d231-4e9a-aeff-9bcc55be2d34_04-1242x2208.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/6d/2a/326d2a95-329a-bb30-c491-a8e219ecaa70/d09d7800-f33b-4f91-b9a7-1c0a8a9fc7bb_05-1242x2208.png/392x696bb.png"
       ],
-      "version" : "32.4",
-      "versionDate" : "2026-12-07",
-      "versionDescription" : "• Twitch updated to v32.4",
-      "size" : 199109112,
-      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.4.+.TwitchAdBlock.v0.1.31.ipa",
+      "version" : "32.5",
+      "versionDate" : "2026-12-16",
+      "versionDescription" : "• Twitch updated to v32.5\n• TwitchAdBlock updated to v0.1.35",
+      "size" : 199795441,
+      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.5.+.TwitchAdBlock.v0.1.35.ipa",
       "versions" : [
+        {
+          "version" : "32.5",
+          "date" : "2026-12-16",
+          "localizedDescription" : "• Twitch updated to v32.5\n• TwitchAdBlock updated to v0.1.35",
+          "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.5.+.TwitchAdBlock.v0.1.35.ipa",
+          "size" : 199795441,
+          "sha256" : "58f8da54b4ffccfc43c5fc40e1d09b473f2381e447b835f330dd3ae5f882aca7"
+        },
         {
           "version" : "32.4",
           "date" : "2026-12-07",
