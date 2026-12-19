@@ -2442,12 +2442,20 @@
       "category" : "utilities",
       "beta" : false,
       "screenshotURLs" : [],
-      "version" : "2.1.9",
-      "versionDate" : "2026-11-28",
-      "versionDescription" : "• BuildBox updated to v2.1.9",
-      "size" : 27614211,
-      "downloadURL" : "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+      "version" : "2.2.0",
+      "versionDate" : "2026-12-18",
+      "versionDescription" : "• BuildBox updated to v2.2.0",
+      "size" : 28376493,
+      "downloadURL" : "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
       "versions" : [
+        {
+          "version" : "2.2.0",
+          "date" : "2026-12-18",
+          "localizedDescription" : "• BuildBox updated to v2.2.0",
+          "downloadURL" : "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
+          "size" : 28376493,
+          "minOSVersion" : "18.0"
+        },
         {
           "version" : "2.1.9",
           "date" : "2026-11-28",
