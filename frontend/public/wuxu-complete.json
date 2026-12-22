@@ -2065,6 +2065,14 @@
       "iconURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/43/35/8e43350e-2dad-ac27-13d4-71eac741cf80/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
       "versions" : [
         {
+          "version" : "21.51.1",
+          "date" : "2026-12-21",
+          "localizedDescription" : "• YouTube updated to v21.51.1\n• YTPlus updated to v6.0.3",
+          "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.51.1.+.YTPlus.v6.0.3.ipa",
+          "size" : 175925984,
+          "sha256" : "5890d31801e1ffe9fa6d3b43b6d1b30b33f7b0517c2f4cab9a365410ae72e65f"
+        },
+        {
           "version" : "21.50.4",
           "date" : "2026-12-16",
           "localizedDescription" : "• YouTube updated to v21.50.4\n• YTPlus updated to v6.0.2",
@@ -2174,11 +2182,11 @@
         }
       ],
       "localizedDescription" : "DO NOT ENABLE RETURN YOUTUBE DISLIKE, IT CAN CRASH THE APP.\n\nTweak preferences can be found in the YouTube Settings\n\nFeatures:\n\n• Download videos, audio (including audio track selection), thumbnails, posts, and profile pictures\n• Copy video, comment, and post information\n• Interface customization: Remove feed elements, reorder tabs, enable OLED mode, and as use Shorts-only mode\n• Player settings: Gestures, default quality, preferred audio track\n• Save, Load and Restore settings. Clear cache once or automatically on app startup\n• Built-in SponsorBlock\n• And much, much more",
-      "size" : 175240305,
-      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.50.4.+.YTPlus.v6.0.2.ipa",
-      "versionDate" : "2026-12-16",
+      "size" : 175925984,
+      "downloadURL" : "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.v21.51.1.+.YTPlus.v6.0.3.ipa",
+      "versionDate" : "2026-12-21",
       "beta" : false,
-      "versionDescription" : "• YouTube updated to v21.50.4\n• YTPlus updated to v6.0.2",
+      "versionDescription" : "• YouTube updated to v21.51.1\n• YTPlus updated to v6.0.3",
       "appPermissions" : {
         "entitlements" : [
           "application-identifier",
@@ -2222,7 +2230,7 @@
       "subtitle" : "The All-In-One Tweak for YouTube.",
       "tintColor" : "f90505",
       "bundleIdentifier" : "com.google.ios.youtube",
-      "version" : "21.50.4"
+      "version" : "21.51.1"
     },
     {
       "iconURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/b2/08/d6b20859-b86e-5b7c-4ebc-8258c0f9b754/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
@@ -2990,6 +2998,16 @@
   ],
   "news" : [
     {
+      "title" : "YouTube++ Updated!",
+      "identifier" : "update-com.google.ios.youtube",
+      "caption" : "YouTube updated to v21.51.1",
+      "date" : "2026-12-22",
+      "tintColor" : "f90505",
+      "notify" : false,
+      "appID" : "com.google.ios.youtube",
+      "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/43/35/8e43350e-2dad-ac27-13d4-71eac741cf80/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "title" : "YouTube Music++ Updated!",
       "identifier" : "update-com.google.ios.youtubemusic",
       "caption" : "YouTube Music updated to v9.51.1",
@@ -3058,16 +3076,6 @@
       "notify" : false,
       "appID" : "com.reddit.Reddit",
       "imageURL" : "https://www.investopedia.com/thmb/q2-oTV_wD-ynvqaI2OYvE-y4QB4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1048288996-865a5458473b4ede9773207d39ad29d0.jpg"
-    },
-    {
-      "title" : "YouTube++ Updated!",
-      "identifier" : "update-com.google.ios.youtube",
-      "caption" : "YouTube updated to v21.50.4",
-      "date" : "2026-12-16",
-      "tintColor" : "f90505",
-      "notify" : false,
-      "appID" : "com.google.ios.youtube",
-      "imageURL" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/43/35/8e43350e-2dad-ac27-13d4-71eac741cf80/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "title" : "SoundCloud++ Updated!",
